@@ -1,1 +1,2 @@
 # Predicting-restaurant-tips-using-predictive-analytics-on-Excel
+This project uses Excel's predictive analytics features to estimate restaurant tip amounts based on customer and order data. The dataset was cleaned, analyzed, and visualized using Excel tools such as Pivot Tables, Charts, and Forecasting techniques. The goal is to identify patterns that influence tipping behavior and build a simple model for predicting future tips. This project demonstrates data analysis, visualization, and predictive modeling skills using Microsoft Excel.
